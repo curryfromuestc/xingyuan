@@ -1,0 +1,64 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : mac_ooo_p2
+Version: O-2018.06-SP1
+Date   : Wed Jun  3 02:39:04 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: lsi_10k
+Wire Load Model Mode: top
+
+  Startpoint: u_rr_iss_reg_0_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_u_sbi_data_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_rr_iss_reg_0_/CP (FD2P)                0.00       0.00 r
+  u_rr_iss_reg_0_/Q (FD2P)                 1.84       1.84 r
+  U609/Z (IVDA)                            0.77       2.61 r
+  U1054/Z (NR2)                            0.37       2.98 f
+  U794/Z (ND2P)                            0.69       3.67 r
+  U645/Z (AO3)                             0.50       4.17 f
+  U488/Z (OR2P)                            1.11       5.28 f
+  U487/Z (ND2P)                            0.81       6.09 r
+  U224/Z (ND4P)                            0.57       6.66 f
+  U485/Z (NR2P)                            0.82       7.48 r
+  U585/Z (AN2P)                            0.90       8.38 r
+  U723/Z (ND3P)                            0.52       8.90 f
+  U722/Z (AO3P)                            0.76       9.66 r
+  U1196/Z (AO7P)                           0.37      10.03 f
+  U976/Z (ND2P)                            0.75      10.78 r
+  U974/Z2 (B2I)                            0.75      11.53 r
+  U1200/Z (NR2P)                           0.36      11.89 f
+  U1034/Z (AN2P)                           1.01      12.90 f
+  U910/Z2 (B2I)                            1.09      13.99 f
+  U1316/Z (AO2P)                           1.06      15.05 r
+  U1320/Z (ND4P)                           0.57      15.62 f
+  U1321/Z (NR2P)                           0.82      16.43 r
+  U954/Z (MUX21L)                          0.42      16.86 f
+  u_u_sbi_data_reg_0_/D (FD2)              0.00      16.86 f
+  data arrival time                                  16.86
+
+  clock clk (rise edge)                    5.00       5.00
+  clock network delay (ideal)              0.00       5.00
+  u_u_sbi_data_reg_0_/CP (FD2)             0.00       5.00 r
+  library setup time                      -0.85       4.15
+  data required time                                  4.15
+  -----------------------------------------------------------
+  data required time                                  4.15
+  data arrival time                                 -16.86
+  -----------------------------------------------------------
+  slack (VIOLATED)                                  -12.71
+
+
+1

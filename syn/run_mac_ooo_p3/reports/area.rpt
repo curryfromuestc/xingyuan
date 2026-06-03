@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : mac_ooo_p3
+Version: O-2018.06-SP1
+Date   : Wed Jun  3 02:43:18 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    lsi_10k (File: /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db)
+
+Number of ports:                           67
+Number of nets:                          4812
+Number of cells:                         3982
+Number of combinational cells:           3098
+Number of sequential cells:               884
+Number of macros/black boxes:               0
+Number of buf/inv:                        464
+Number of references:                      51
+
+Combinational area:               7160.000000
+Buf/Inv area:                      657.000000
+Noncombinational area:            6502.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 13662.000000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  -------------------  ---------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-  Black-
+                                  Total       Total    national   national   boxes   Design
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+mac_ooo_p3                        13662.0000    100.0  7160.0000  6502.0000  0.0000  mac_ooo_p3
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+Total                                                  7160.0000  6502.0000  0.0000
+
+1

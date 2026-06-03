@@ -1,0 +1,384 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+set search_path [concat $search_path {/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn} ]
+. /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn /home/public/app/synopsys/syn/O-2018.06-SP1/minpower/syn /home/public/app/synopsys/syn/O-2018.06-SP1/dw/syn_ver /home/public/app/synopsys/syn/O-2018.06-SP1/dw/sim_ver /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn
+set target_library lsi_10k.db
+lsi_10k.db
+set link_library "* lsi_10k.db dw_foundation.sldb"
+* lsi_10k.db dw_foundation.sldb
+analyze -format sverilog [list {/home/yanggl/code/xingyuan/rtl/mac_pkg.sv} {/home/yanggl/code/xingyuan/rtl/skid_buffer.sv} {/home/yanggl/code/xingyuan/rtl/mac_datapath.sv} {/home/yanggl/code/xingyuan/rtl/mac_unit.sv} {/home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv} {/home/yanggl/code/xingyuan/rtl/mac_syn_wrappers.sv}]
+Running PRESTO HDLC
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_pkg.sv
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_pkg.sv:3: The package mac_pkg has already been analyzed. It is being replaced. (VER-26)
+Compiling source file /home/yanggl/code/xingyuan/rtl/skid_buffer.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_datapath.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_unit.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_syn_wrappers.sv
+Presto compilation completed successfully.
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db'
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/dw_foundation.sldb'
+1
+elaborate mac_ooo_p3
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/gtech.db'
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/standard.sldb'
+  Loading link library 'lsi_10k'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully.
+Elaborated 1 design.
+Current design is now 'mac_ooo_p3'.
+Information: Building the design 'mac_unit_ooo' instantiated from design 'mac_ooo_p3' with
+	the parameters "PIPE_STAGES=3". (HDL-193)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv:69: signed to unsigned conversion occurs. (VER-318)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv:71: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine mac_unit_ooo_PIPE_STAGES3 line 129 in file
+		'/home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       res_reg       | Flip-flop |  272  |  Y  | N  | N  | N  | N  | N  | N  |
+|       ga_reg        | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       gb_reg        | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       gc_reg        | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     issued_reg      | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      done_reg       | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     rr_iss_reg      | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     rr_out_reg      | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       da_reg        | Flip-flop |  128  |  Y  | N  | N  | N  | N  | N  | N  |
+|       db_reg        | Flip-flop |  128  |  Y  | N  | N  | N  | N  | N  | N  |
+|       dc_reg        | Flip-flop |  128  |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+===================================================================
+|       block name/line         | Inputs | Outputs | # sel inputs |
+===================================================================
+| mac_unit_ooo_PIPE_STAGES3/57  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/58  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/59  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/70  |   16   |    1    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/92  |   16   |   24    |      4       |
+| mac_unit_ooo_PIPE_STAGES3/118 |   16   |   17    |      4       |
+===================================================================
+Presto compilation completed successfully.
+Information: Building the design 'skid_buffer' instantiated from design 'mac_unit_ooo_PIPE_STAGES3' with
+	the parameters "W=32'h0000001c". (HDL-193)
+
+Inferred memory devices in process
+	in routine skid_buffer_0000001c line 35 in file
+		'/home/yanggl/code/xingyuan/rtl/skid_buffer.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |  28   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      full_reg       | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'mac_datapath' instantiated from design 'mac_unit_ooo_PIPE_STAGES3' with
+	the parameters "PIPE_STAGES=32'h00000003". (HDL-193)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_datapath.sv:56: signed to unsigned conversion occurs. (VER-318)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_datapath.sv:63: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine mac_datapath_00000003 line 53 in file
+		'/home/yanggl/code/xingyuan/rtl/mac_datapath.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       idr_reg       | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       vld_reg       | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine mac_datapath_00000003 line 93 in file
+		'/home/yanggl/code/xingyuan/rtl/mac_datapath.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|   g_p3.r_out_reg    | Flip-flop |  17   |  Y  | N  | N  | N  | N  | N  | N  |
+|  g_p3.r_pp_hi_reg   | Flip-flop |  12   |  Y  | N  | N  | N  | N  | N  | N  |
+|  g_p3.r_pp_lo_reg   | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|    g_p3.r_c0_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|    g_p3.r_p_reg     | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|    g_p3.r_c1_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'skid_buffer' instantiated from design 'mac_unit_ooo_PIPE_STAGES3' with
+	the parameters "W=32'h00000015". (HDL-193)
+
+Inferred memory devices in process
+	in routine skid_buffer_00000015 line 35 in file
+		'/home/yanggl/code/xingyuan/rtl/skid_buffer.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |  21   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      full_reg       | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+1
+current_design mac_ooo_p3
+Current design is 'mac_ooo_p3'.
+{mac_ooo_p3}
+link
+
+  Linking design 'mac_ooo_p3'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (5 designs)               /home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/mac_ooo_p3.db, etc
+  lsi_10k (library)           /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db
+  dw_foundation.sldb (library) /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/dw_foundation.sldb
+
+1
+create_clock -period 5.0 [get_ports clk]
+1
+if {[catch {compile_ultra}]} { compile }
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Warning: The cache_read directory ~ is not readable.  (SYNOPT-10)
+Warning: The cache_write directory ~ is not writable. So no cache elements can be written.   (SYNOPT-11)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        | O-2018.06-DWBB_201806.1 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 6 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'mac_ooo_p3'
+
+Loaded alib file './alib-52/lsi_10k.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u/u_sbi before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/u_dp before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/u_sbo before Pass 1 (OPT-776)
+Information: Ungrouping 3 of 5 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'mac_unit_ooo_PIPE_STAGES3'
+Information: Added key list 'DesignWare' to design 'mac_unit_ooo_PIPE_STAGES3'. (DDB-72)
+Information: In design 'mac_unit_ooo_PIPE_STAGES3', the register 'u_dp/g_p3.r_pp_lo_reg[14]' is removed because it is merged to 'u_dp/g_p3.r_pp_lo_reg[15]'. (OPT-1215)
+Information: In design 'mac_unit_ooo_PIPE_STAGES3', the register 'u_dp/g_p3.r_pp_lo_reg[13]' is removed because it is merged to 'u_dp/g_p3.r_pp_lo_reg[15]'. (OPT-1215)
+Information: In design 'mac_unit_ooo_PIPE_STAGES3', the register 'u_dp/g_p3.r_pp_lo_reg[12]' is removed because it is merged to 'u_dp/g_p3.r_pp_lo_reg[15]'. (OPT-1215)
+ Implement Synthetic for 'mac_unit_ooo_PIPE_STAGES3'.
+  Processing 'mac_ooo_p3'
+Memory usage for J1 task 169 Mbytes -- main task 154 Mbytes.
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Warning: Target library(s) are not characterized for internal power.  Compile with power constraints is NOT recommended. (PWR-13)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Ungrouping hierarchy u 'mac_unit_ooo_PIPE_STAGES3' #insts = 3804. (OPT-777)
+Information: Added key list 'DesignWare' to design 'mac_ooo_p3'. (DDB-72)
+  Mapping Optimization (Phase 1)
+  Mapping Optimization (Phase 2)
+  Mapping Optimization (Phase 3)
+  Mapping Optimization (Phase 4)
+  Mapping Optimization (Phase 5)
+  Mapping Optimization (Phase 6)
+  Mapping Optimization (Phase 7)
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:02:27   14380.0     16.85    4718.5       0.0                              0.0000
+    0:02:31   14535.0     14.12    4477.9       0.0                              0.0000
+    0:02:31   14535.0     14.12    4477.9       0.0                              0.0000
+    0:02:32   14512.0     14.12    4494.7       0.0                              0.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+Information: In design 'mac_ooo_p3', the register 'u/u_dp/g_p3.r_pp_lo_reg[11]' is removed because it is merged to 'u/u_dp/g_p3.r_pp_lo_reg[15]'. (OPT-1215)
+    0:02:33   14364.0     14.12    4477.1       0.0                              0.0000
+    0:02:33   14261.0     14.12    4980.5       0.0                              0.0000
+    0:02:33   14261.0     14.12    4980.5       0.0                              0.0000
+    0:03:16   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:16   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:16   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:16   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:19   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:19   14584.0     13.24    4882.6       0.0                              0.0000
+    0:03:23   14601.0     13.18    4874.5       0.0                              0.0000
+    0:03:23   14601.0     13.18    4874.5       0.0                              0.0000
+    0:03:27   14613.0     13.15    4869.4       0.0                              0.0000
+    0:03:27   14613.0     13.15    4869.4       0.0                              0.0000
+    0:03:29   14626.0     13.12    4867.5       0.0                              0.0000
+    0:03:29   14626.0     13.12    4867.5       0.0                              0.0000
+    0:03:31   14626.0     13.12    4866.7       0.0                              0.0000
+    0:03:31   14626.0     13.12    4866.7       0.0                              0.0000
+    0:03:31   14628.0     13.12    4867.1       0.0                              0.0000
+    0:03:31   14628.0     13.12    4867.1       0.0                              0.0000
+    0:03:33   14628.0     13.12    4867.1       0.0                              0.0000
+    0:03:33   14587.0     13.00    4853.4       0.0 u/u_sbo/data_reg[14]/D       0.0000
+    0:03:34   14558.0     12.96    4849.2       0.0                              0.0000
+    0:03:44   14619.0     12.94    4845.4       0.0                              0.0000
+    0:03:45   14594.0     12.86    4835.4       0.0 u/u_sbo/data_reg[13]/D       0.0000
+    0:03:45   14571.0     12.83    4829.4       0.0                              0.0000
+    0:03:53   14655.0     12.83    4826.3       0.0                              0.0000
+    0:03:53   14655.0     12.83    4826.3       0.0                              0.0000
+    0:03:53   14594.0     12.83    4825.6       0.0                              0.0000
+    0:03:53   14594.0     12.83    4825.6       0.0                              0.0000
+    0:03:54   14594.0     12.83    4825.6       0.0                              0.0000
+    0:03:54   14594.0     12.83    4825.6       0.0                              0.0000
+    0:03:54   14598.0     12.83    4825.5       0.0                              0.0000
+    0:03:54   14598.0     12.83    4825.5       0.0                              0.0000
+    0:03:55   14598.0     12.83    4825.5       0.0                              0.0000
+    0:03:55   14598.0     12.83    4825.5       0.0                              0.0000
+    0:03:57   14607.0     12.80    4821.3       0.0                              0.0000
+    0:03:57   14607.0     12.80    4821.3       0.0                              0.0000
+    0:04:00   14609.0     12.80    4821.3       0.0                              0.0000
+    0:04:00   14609.0     12.80    4821.3       0.0                              0.0000
+    0:04:01   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:01   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:04   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:04   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:04   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:04   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:07   14611.0     12.80    4821.3       0.0                              0.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:04:08   14611.0     12.80    4821.3       0.0                              0.0000
+    0:04:08   14318.0     12.80    4738.3       0.0                              0.0000
+    0:04:08   14246.0     12.78    4729.8       0.0                              0.0000
+    0:04:08   14246.0     12.78    4729.8       0.0                              0.0000
+    0:04:08   14244.0     12.78    4799.1       0.0                              0.0000
+    0:04:08   13993.0     12.77    4775.0       0.0                              0.0000
+    0:04:11   14022.0     12.71    4769.2       0.0                              0.0000
+    0:04:11   13990.0     12.70    4763.2       0.0                              0.0000
+    0:04:11   13991.0     12.70    4763.3       0.0                              0.0000
+    0:04:11   13662.0     12.70    4724.2       0.0                              0.0000
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+change_names -rules verilog -hierarchy
+1
+write -format verilog -hierarchy -output {/home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/outputs/mac_ooo_p3.v}
+Writing verilog file '/home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/outputs/mac_ooo_p3.v'.
+1
+report_area -hierarchy > {/home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/reports/area.rpt}
+report_timing > {/home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/reports/timing.rpt}
+report_qor > {/home/yanggl/code/xingyuan/syn/run_mac_ooo_p3/reports/qor.rpt}
+exit
+
+Memory usage for main task 198 Mbytes.
+Memory usage for this session 198 Mbytes.
+CPU usage for this session 174 seconds ( 0.05 hours ).
+
+Thank you...

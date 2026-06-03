@@ -1,0 +1,353 @@
+#######################################################################################
+# log primitive debug message of FSDB dumping                                         #
+# This is for R&D to analyze when there are issues happening when FSDB dump           #
+#######################################################################################
+ANF: vcsd_get_serial_mode_status('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_get_serial_mode_status')
+ANF: vcsd_enable_sva_success_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_enable_sva_success_callback')
+ANF: vcsd_disable_sva_success_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_disable_sva_success_callback')
+ANF: vcsd_get_power_scope_name('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_get_power_scope_name')
+ANF: vcsd_begin_no_value_var_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_begin_no_value_var_info')
+ANF: vcsd_end_no_value_var_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_end_no_value_var_info')
+ANF: vcsd_remove_xprop_merge_mode_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vcsd_remove_xprop_merge_mode_callback')
+ANF: vhpi_get_cb_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_get_cb_info')
+ANF: vhpi_free_handle('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_free_handle')
+ANF: vhpi_fetch_vcsd_handle('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_fetch_vcsd_handle')
+ANF: vhpi_fetch_vpi_handle('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_fetch_vpi_handle')
+ANF: vhpi_has_verilog_parent('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_has_verilog_parent')
+ANF: vhpi_is_verilog_scope('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhpi_is_verilog_scope')
+ANF: scsd_xprop_is_enabled('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_is_enabled')
+ANF: scsd_xprop_sig_is_promoted('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_sig_is_promoted')
+ANF: scsd_xprop_int_xvalue('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_int_xvalue')
+ANF: scsd_xprop_bool_xvalue('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_bool_xvalue')
+ANF: scsd_xprop_enum_xvalue('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_enum_xvalue')
+ANF: scsd_xprop_register_merge_mode_cb('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_register_merge_mode_cb')
+ANF: scsd_xprop_delete_merge_mode_cb('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_delete_merge_mode_cb')
+ANF: scsd_xprop_get_merge_mode('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_xprop_get_merge_mode')
+ANF: scsd_thread_get_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_thread_get_info')
+ANF: scsd_thread_vc_init('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_thread_vc_init')
+ANF: scsd_master_set_delta_sync_cbk('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_master_set_delta_sync_cbk')
+ANF: scsd_fgp_get_fsdb_cores('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: scsd_fgp_get_fsdb_cores')
+ANF: msvEnableDumpingMode('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvEnableDumpingMode')
+ANF: msvGetVersion('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetVersion')
+ANF: msvGetInstProp('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetInstProp')
+ANF: msvIsSpiceEngineReady('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvIsSpiceEngineReady')
+ANF: msvSetAddProbeCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetAddProbeCallback')
+ANF: msvGetInstHandle('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetInstHandle')
+ANF: msvGetProbeByInst('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetProbeByInst')
+ANF: msvGetSigHandle('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetSigHandle')
+ANF: msvGetProbeBySig('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetProbeBySig')
+ANF: msvGetProbeInfo('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetProbeInfo')
+ANF: msvRelease('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvRelease')
+ANF: msvSetVcCallbackFunc('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetVcCallbackFunc')
+ANF: msvCheckVcCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvCheckVcCallback')
+ANF: msvAddVcCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvAddVcCallback')
+ANF: msvRemoveVcCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvRemoveVcCallback')
+ANF: msvGetLatestValue('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetLatestValue')
+ANF: msvSetEndofSimCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetEndofSimCallback')
+ANF: msvIgnoredProbe('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvIgnoredProbe')
+ANF: msvGetThruNetInfo('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetThruNetInfo')
+ANF: msvFreeThruNetInfo('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvFreeThruNetInfo')
+ANF: PI_ace_get_output_time_unit('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: PI_ace_get_output_time_unit')
+ANF: PI_ace_sim_sync('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: PI_ace_sim_sync')
+ANF: msvGetRereadInitFile('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetRereadInitFile')
+ANF: msvSetBeforeRereadCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetBeforeRereadCallback')
+ANF: msvSetAfterRereadCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetAfterRereadCallback')
+ANF: msvSetForceCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetForceCallback')
+ANF: msvSetReleaseCallback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvSetReleaseCallback')
+ANF: msvGetForceStatus('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: msvGetForceStatus')
+ANF: vhdi_dt_get_type('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_type')
+ANF: vhdi_dt_get_key('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_key')
+ANF: vhdi_dt_get_vhdl_enum_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_vhdl_enum_info')
+ANF: vhdi_dt_get_vhdl_physical_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_vhdl_physical_info')
+ANF: vhdi_dt_get_vhdl_array_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_vhdl_array_info')
+ANF: vhdi_dt_get_vhdl_record_info('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_dt_get_vhdl_record_info')
+ANF: vhdi_def_traverse_module('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_traverse_module')
+ANF: vhdi_def_traverse_scope('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_traverse_scope')
+ANF: vhdi_def_traverse_variable('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_traverse_variable')
+ANF: vhdi_def_get_module_id_by_vhpi('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_get_module_id_by_vhpi')
+ANF: vhdi_def_get_handle_by_module_id('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_get_handle_by_module_id')
+ANF: vhdi_def_get_variable_info_by_vhpi('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_get_variable_info_by_vhpi')
+ANF: vhdi_def_free('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_def_free')
+ANF: vhdi_ist_traverse_scope('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_traverse_scope')
+ANF: vhdi_ist_traverse_variable('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_traverse_variable')
+ANF: vhdi_ist_convert_by_vhpi('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_convert_by_vhpi')
+ANF: vhdi_ist_clone('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_clone')
+ANF: vhdi_ist_free('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_free')
+ANF: vhdi_ist_hash_key('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_hash_key')
+ANF: vhdi_ist_compare('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_compare')
+ANF: vhdi_ist_get_value_addr('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_get_value_addr')
+ANF: vhdi_set_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_set_scsd_callback')
+ANF: vhdi_cbk_set_force_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_cbk_set_force_callback')
+ANF: vhdi_trigger_init_force('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_trigger_init_force')
+ANF: vhdi_ist_check_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_check_scsd_callback')
+ANF: vhdi_ist_add_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_add_scsd_callback')
+ANF: vhdi_ist_remove_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_remove_scsd_callback')
+ANF: vhdi_ist_get_scsd_user_data('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_get_scsd_user_data')
+ANF: vhdi_add_time_change_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_add_time_change_callback')
+ANF: vhdi_get_real_value_by_value_addr('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_get_real_value_by_value_addr')
+ANF: vhdi_get_64_value_by_value_addr('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_get_64_value_by_value_addr')
+ANF: vhdi_xprop_inst_is_promoted('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_xprop_inst_is_promoted')
+ANF: vdi_ist_convert_by_vhdi('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vdi_ist_convert_by_vhdi')
+ANF: vhdi_ist_get_module_id('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_ist_get_module_id')
+ANF: vhdi_refine_foreign_scope_type('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_refine_foreign_scope_type')
+ANF: vhdi_flush_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_flush_callback')
+ANF: vhdi_set_orig_name('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_set_orig_name')
+ANF: vhdi_set_dump_pt('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_set_dump_pt')
+ANF: vhdi_get_fsdb_option('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_get_fsdb_option')
+ANF: vhdi_fgp_get_mode('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_fgp_get_mode')
+ANF: vhdi_node_register_composite_var('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_register_composite_var')
+ANF: vhdi_node_analysis('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_analysis')
+ANF: vhdi_node_id('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_id')
+ANF: vhdi_node_ist_check_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_ist_check_scsd_callback')
+ANF: vhdi_node_ist_add_scsd_callback('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_ist_add_scsd_callback')
+ANF: vhdi_node_ist_get_value_addr('/home/yanggl/code/xingyuan/sim/work_basic_p3/simv: undefined symbol: vhdi_node_ist_get_value_addr')
+VCS compile option:
+ option[0]: /home/yanggl/code/xingyuan/sim/work_basic_p3/simv
+ option[1]: -l
+ option[2]: sim.log
+ option[3]: +fsdb=basic_p3.fsdb
+ option[4]: /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/bin/vcs1
+ option[5]: -Mcc=gcc
+ option[6]: -Mcplusplus=g++
+ option[7]: -Masflags=
+ option[8]: -Mcfl= -pipe -fPIC -O -I/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/include 
+ option[9]: -Mxcflags= -pipe -fPIC -I/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/include
+ option[10]: -Mldflags= -rdynamic 
+ option[11]: -Mout=simv
+ option[12]: -Mamsrun=
+ option[13]: -Mvcsaceobjs=
+ option[14]: -Mobjects= /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvirsim.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/liberrorinf.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libsnpsmalloc.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvfs.so /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a 
+ option[15]: -Mexternalobj=
+ option[16]: -Msaverestoreobj=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/vcs_save_restore_new.o
+ option[17]: -Mcrt0=
+ option[18]: -Mcrtn=
+ option[19]: -Mcsrc=
+ option[20]: -Msyslibs=/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a -ldl -lm 
+ option[21]: -l
+ option[22]: compile.log
+ option[23]: -full64
+ option[24]: -debug_access+all
+ option[25]: +vpi
+ option[26]: +vcsd1
+ option[27]: +itf+/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/vcsdp_lite.tab
+ option[28]: -P
+ option[29]: /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab
+ option[30]: -top
+ option[31]: tb_mac_unit
+ option[32]: -o
+ option[33]: simv
+ option[34]: -timescale=1ns/1ps
+ option[35]: +define+PIPE_STAGES=3
+ option[36]: -picarchive
+ option[37]: -P
+ option[38]: /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/verdi.tab
+ option[39]: -fsdb
+ option[40]: -sverilog
+ option[41]: -gen_obj
+ option[42]: -f
+ option[43]: /home/yanggl/code/xingyuan/sim/flist_basic.f
+ option[44]: -load
+ option[45]: /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/libnovas.so:FSDBDumpCmd
+ option[46]: timescale=1ns/1ps
+Chronologic Simulation VCS Release O-2018.09-SP2_Full64
+Linux 5.15.0-179-generic #189-Ubuntu SMP Tue May 5 18:20:56 UTC 2026 x86_64
+CPU cores: 256
+Limit information:
+======================================
+cputime		unlimited
+filesize		unlimited
+datasize		unlimited
+stacksize		8192 kbytes
+coredumpsize		0 kbytes
+memoryuse		unlimited
+vmemoryuse		unlimited
+descriptors		1048576
+memorylocked		99047880 kbytes
+maxproc		3094756
+======================================
+(Special)Runtime environment variables:
+
+Runtime environment variables:
+LC_HOME=/home/public/app/synopsys/lc/O-2018.06-SP1
+LSCOLORS=Gxfxcxdxdxegedabagacad
+npm_config_yes=true
+PIP_NO_INPUT=1
+PYTHONUNBUFFERED=1
+ZELLIJ_SESSION_NAME=stellar-pepper
+LESS=FRX
+VCS_TARGET_ARCH=linux64
+CONDA_EXE=/home/yanggl/miniconda3/bin/conda
+_CE_M=
+COMPOSER_NO_INTERACTION=1
+OMPCODE=1
+SYNOPSYS_LC_HOME=/home/public/app/synopsys/lc/O-2018.06-SP1
+HISTSIZE=2147450879
+TF_IN_AUTOMATION=1
+VCS_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+PNPM_UPDATE_NOTIFIER=false
+SPYGLASS_HOME=/home/public/app/synopsys/spyglass/SpyGlass-L2016.06/SPYGLASS_HOME
+GLAB_PAGER=cat
+CLOUDSDK_CORE_DISABLE_PROMPTS=1
+CLAUDE_CODE_NO_FLICKER=1
+VERDI_HOME=/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2
+PT_HOME=/home/public/app/synopsys/pts/O-2018.06-SP1
+OSH=/home/yanggl/.oh-my-bash
+GPG_TTY=not a tty
+EDITOR=true
+GH_PAGER=cat
+GTK_MODULES=appmenu-gtk-module
+GH_PROMPT_DISABLED=1
+PWD=/home/yanggl/code/xingyuan/sim/work_basic_p3
+LOGNAME=yanggl
+ZELLIJ_PANE_ID=5
+XDG_SESSION_TYPE=tty
+CONDA_PREFIX=/home/yanggl/miniconda3
+PWR_HOME=/home/public/app/synopsys/pwr/O-2018.06
+CLAUDECODE=1
+DC_HOME=/home/public/app/synopsys/syn/O-2018.06-SP1
+SCL_HOME=/home/public/app/synopsys/scl/2018.06
+MOTD_SHOWN=pam
+HOME=/home/yanggl
+DELTA_PAGER=cat
+SSH_ASKPASS=/usr/bin/false
+LANG=C
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:
+AWS_PAGER=
+YARN_ENABLE_PROGRESS_BARS=0
+CONDA_PROMPT_MODIFIER=(base) 
+https_proxy=http://myproxyuser:12345678@98.143.158.207:3128
+SSH_CONNECTION=127.0.0.1 52838 127.0.0.1 22
+CLAUDE_CODE_AUTO_COMPACT_WINDOW=500000
+PSQL_PAGER=cat
+_CONDA_EXE=/home/yanggl/miniconda3/bin/conda
+LESSCLOSE=/usr/bin/lesspipe %s %s
+XDG_SESSION_CLASS=user
+_CONDA_ROOT=/home/yanggl/miniconda3
+SNPSLMD_LICENSE_FILE=27000@bics109
+TERM=dumb
+BAT_PAGER=cat
+_CE_CONDA=
+LESSOPEN=| /usr/bin/lesspipe %s
+USER=yanggl
+GIT_PAGER=cat
+YARN_ENABLE_TELEMETRY=0
+PIP_DISABLE_PIP_VERSION_CHECK=1
+CLAUDE_CODE_EFFORT_LEVEL=max
+CONDA_SHLVL=1
+MANPAGER=cat
+VISUAL=true
+ICC_HOME=/home/public/app/synopsys/icc/O-2018.06-SP1
+FM_HOME=/home/public/app/synopsys/fm/O-2018.06-SP1
+SHLVL=1
+GIT_EDITOR=true
+PAGER=cat
+SNPS_COMPAT_HOME=/home/public/app/synopsys/compat
+npm_config_fund=false
+SYSTEMD_PAGER=cat
+VCS_MX_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+UBUNTU_MENUPROXY=1
+XDG_SESSION_ID=193
+http_proxy=http://myproxyuser:12345678@98.143.158.207:3128
+NO_COLOR=1
+TF_INPUT=0
+LM_LICENSE_FILE=27000@bics109
+npm_config_progress=false
+CONDA_PYTHON_EXE=/home/yanggl/miniconda3/bin/python
+LD_LIBRARY_PATH=/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64
+LC_CTYPE=en_US.UTF-8
+XDG_RUNTIME_DIR=/run/user/1006
+MYSQL_PAGER=cat
+HOMEBREW_PAGER=cat
+PNPM_DISABLE_SELF_UPDATE_CHECK=true
+SSH_CLIENT=127.0.0.1 52838 22
+CONDA_DEFAULT_ENV=base
+ICC2_HOME=/home/public/app/synopsys/icc2/O-2018.06-SP1
+BUN_INSTALL=/home/yanggl/.bun
+LC_ALL=C
+CARGO_TERM_PROGRESS_WHEN=never
+DVE_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+XDG_DATA_DIRS=/usr/share/gnome:/home/yanggl/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+PATH=/home/public/app/synopsys/compat/bin:/home/public/app/synopsys/spyglass/SpyGlass-L2016.06/SPYGLASS_HOME/bin:/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/bin:/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/gui/dve/bin:/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/bin:/home/public/app/synopsys/scl/2018.06/linux64/bin:/home/yanggl/.bun/bin:/home/yanggl/.local/bin:/home/yanggl/.local/bin:/home/yanggl/.cargo/bin:/home/yanggl/.bun/bin:/home/yanggl/.local/bin:/home/yanggl/.local/bin:/home/yanggl/.local/bin:/home/yanggl/.local/bin:/home/yanggl/.local/bin:/home/yanggl/miniconda3/bin:/home/yanggl/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+HISTFILESIZE=2147450879
+CI=1
+ZELLIJ=0
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1006/bus
+npm_config_update_notifier=false
+SNPS_ROOT=/home/public/app/synopsys
+SSH_TTY=/dev/pts/1
+npm_config_audit=false
+SYN_HOME=/home/public/app/synopsys/syn/O-2018.06-SP1
+DEBIAN_FRONTEND=noninteractive
+GIT_TERMINAL_PROMPT=0
+OLDPWD=/home/yanggl/code/hardware-debug-skill
+DISPLAY=
+VCS_HEAP_EXEC=true
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_STACK_EXEC=true
+VCS_EXEC_DONE=1
+VCS_STOP_SAFE=1
+DVE=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/gui/dve
+SPECMAN_OUTPUT_TO_TTY=1
+Runtime command line arguments:
+argv[0]=/home/yanggl/code/xingyuan/sim/work_basic_p3/simv
+argv[1]=-l
+argv[2]=sim.log
+argv[3]=+fsdb=basic_p3.fsdb
+295 profile - 100
+          CPU/Mem usage: 0.080 sys,  0.180 user,  224.78M mem
+296 Wed Jun  3 02:01:09 2026
+297 pliAppInit
+298 FSDB_GATE is set.
+299 FSDB_RTL is set.
+300 Enable Parallel Dumping.
+301 pliAppMiscSet: New Sim Round
+302 pliEntryInit
+303 LIBSSCORE=found /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/lib/LINUXAMD64/libsscore_vcs201809.so through $NOVAS_HOME setting.
+304 FSDB Dumper for VCS, Release Verdi_O-2018.09-SP2, Linux x86_64/64bit, 02/21/2019
+305 (C) 1996 - 2019 by Synopsys, Inc.
+306 sps_call_fsdbDumpfile_main at 0 : /home/yanggl/code/xingyuan/tb/tb_mac_unit.sv(188)
+307 argv[0]: (handle) tb_mac_unit.unnamed$$_0.fn
+308 *Verdi* : Create FSDB file 'basic_p3.fsdb'
+309 compile option from '/home/yanggl/code/xingyuan/sim/work_basic_p3/simv.daidir/vcs_rebuild'.
+310   "vcs '-full64' '-sverilog' '-debug_access+all' '-P' '/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab' '/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a' '-f' '/home/yanggl/code/xingyuan/sim/flist_basic.f' '-top' 'tb_mac_unit' '-o' 'simv' '-l' 'compile.log' '-timescale=1ns/1ps' '+define+PIPE_STAGES=3' 2>&1"
+311 FSDB_VCS_ENABLE_FAST_VC is enable
+312 sps_call_fsdbDumpvars_vd_main at 0 : /home/yanggl/code/xingyuan/tb/tb_mac_unit.sv(189)
+313 argv[0]: (0)
+314 argv[1]: (handle) tb_mac_unit
+315 [spi_vcs_vd_ppi_create_root]: no upf option
+316 FSDB dumper cannot dump UPF related power signal ($power_tree): no ppiPowerNetwork.
+317 *Verdi* : Begin traversing the scope (tb_mac_unit), layer (0).
+318 *Verdi* : End of traversing.
+319 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.080 sys,  0.190 user,  318.68M mem
+                   incr: 0.000 sys,  0.000 user,  6.63M mem
+                   accu: 0.000 sys,  0.000 user,  6.63M mem
+              accu incr: 0.000 sys,  0.000 user,  6.63M mem
+
+          Count usage: 91 var,  91 idcode,  29 callback
+                 incr: 91 var,  91 idcode,  29 callback
+                 accu: 91 var,  91 idcode,  29 callback
+            accu incr: 91 var,  91 idcode,  29 callback
+320 Wed Jun  3 02:01:09 2026
+321 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.080 sys,  0.190 user,  319.73M mem
+                   incr: 0.000 sys,  0.000 user,  1.05M mem
+                   accu: 0.000 sys,  0.000 user,  7.68M mem
+              accu incr: 0.000 sys,  0.000 user,  1.05M mem
+
+          Count usage: 91 var,  91 idcode,  29 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 91 var,  91 idcode,  29 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+322 Wed Jun  3 02:01:09 2026
+323 End of simulation at 125455000
+324 Wed Jun  3 02:01:09 2026
+325 Begin FSDB profile info:
+326 FSDB Writer : bc1(43349) bcn(30526) mtf/stf(0/0)
+FSDB Writer elapsed time : flush(0.015769) io wait(0.000000) theadpool wait(0.000000) target functin(0.000000)
+FSDB Writer cpu time : MT Compression : 0
+327 End FSDB profile info
+328 Parallel profile    -  Flush:3 Expand:0 ProduceWait:0 ConsumerWait:0 BlockUsed:0
+329                        ProduceTime:0.350714352 ConsumerTime:0.000000000 Buffer:64MB
+330 SimExit
+331 Sim process exit

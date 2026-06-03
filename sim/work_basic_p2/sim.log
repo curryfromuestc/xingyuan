@@ -1,0 +1,24 @@
+Command: /home/yanggl/code/xingyuan/sim/work_basic_p2/simv -l sim.log +fsdb=basic_p2.fsdb
+Chronologic VCS simulator copyright 1991-2018
+Contains Synopsys proprietary information.
+Compiler version O-2018.09-SP2_Full64; Runtime version O-2018.09-SP2_Full64;  Jun  3 02:01 2026
+*Verdi* Loading libsscore_vcs201809.so
+FSDB Dumper for VCS, Release Verdi_O-2018.09-SP2, Linux x86_64/64bit, 02/21/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'basic_p2.fsdb'
+*Verdi* : Begin traversing the scope (tb_mac_unit), layer (0).
+*Verdi* : End of traversing.
+[65000] scenario: same-cycle arrival
+[785000] scenario: skewed arrival
+[2605000] scenario: heavy backpressure (3..20 cycle stalls)
+[6705000] scenario: +-boundary exhaustive (343 cases)
+[29665000] scenario: random regression (1000 txns)
+[99115000] scenario: reset interrupt + recovery
+==== PIPE_STAGES=2 : sent=1803 recv=1765 checked=1765 errors=0 ====
+TEST PASSED
+$finish called from file "/home/yanggl/code/xingyuan/tb/tb_mac_unit.sv", line 218.
+$finish at simulation time            120795000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 120795000 ps
+CPU Time:      0.340 seconds;       Data structure size:   0.0Mb
+Wed Jun  3 02:01:03 2026

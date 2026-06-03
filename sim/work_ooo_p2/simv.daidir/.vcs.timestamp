@@ -1,0 +1,169 @@
+0 
+38
++define+PIPE_STAGES=2
++itf+/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/vcsdp_lite.tab
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvirsim.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/liberrorinf.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libsnpsmalloc.so /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvfs.so /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a
+-Mout=simv
+-Msaverestoreobj=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a -ldl -lm
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/include
+-P
+-P
+-debug_access+all
+-f /home/yanggl/code/xingyuan/sim/flist_ooo.f
+-fsdb
+-full64
+-gen_obj
+-l
+-o simv
+-picarchive
+-sverilog
+-timescale=1ns/1ps
+-top
+/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/bin/vcs1
+/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab
+/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/verdi.tab
+compile.log
+tb_mac_unit_ooo
+108
+sysc_uni_pwd=/home/yanggl/code/xingyuan/sim/work_ooo_p2
+npm_config_yes=true
+npm_config_update_notifier=false
+npm_config_progress=false
+npm_config_fund=false
+npm_config_audit=false
+https_proxy=http://myproxyuser:12345678@98.143.158.207:3128
+http_proxy=http://myproxyuser:12345678@98.143.158.207:3128
+_CONDA_ROOT=/home/yanggl/miniconda3
+_CONDA_EXE=/home/yanggl/miniconda3/bin/conda
+_CE_M=
+_CE_CONDA=
+ZELLIJ_SESSION_NAME=stellar-pepper
+ZELLIJ_PANE_ID=5
+ZELLIJ=0
+YARN_ENABLE_TELEMETRY=0
+YARN_ENABLE_PROGRESS_BARS=0
+XDG_SESSION_TYPE=tty
+XDG_SESSION_ID=193
+XDG_SESSION_CLASS=user
+XDG_RUNTIME_DIR=/run/user/1006
+XDG_DATA_DIRS=/usr/share/gnome:/home/yanggl/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+VMR_MODE_FLAG=64
+VERDI_HOME=/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2
+VCS_TARGET_ARCH=linux64
+VCS_MX_HOME_INTERNAL=1
+VCS_MX_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+VCS_MODE_FLAG=64
+VCS_LOG_FILE=compile.log
+VCS_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+UBUNTU_MENUPROXY=1
+TOOL_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64
+TF_IN_AUTOMATION=1
+TF_INPUT=0
+SYSTEMD_PAGER=cat
+SYN_HOME=/home/public/app/synopsys/syn/O-2018.06-SP1
+SYNOPSYS_LC_HOME=/home/public/app/synopsys/lc/O-2018.06-SP1
+SSH_TTY=/dev/pts/1
+SSH_CONNECTION=127.0.0.1 52838 127.0.0.1 22
+SSH_CLIENT=127.0.0.1 52838 22
+SSH_ASKPASS=/usr/bin/false
+SPYGLASS_HOME=/home/public/app/synopsys/spyglass/SpyGlass-L2016.06/SPYGLASS_HOME
+SNPS_ROOT=/home/public/app/synopsys
+SNPS_COMPAT_HOME=/home/public/app/synopsys/compat
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+SCL_HOME=/home/public/app/synopsys/scl/2018.06
+PYTHONUNBUFFERED=1
+PWR_HOME=/home/public/app/synopsys/pwr/O-2018.06
+PT_HOME=/home/public/app/synopsys/pts/O-2018.06-SP1
+PSQL_PAGER=cat
+PNPM_UPDATE_NOTIFIER=false
+PNPM_DISABLE_SELF_UPDATE_CHECK=true
+PIP_NO_INPUT=1
+PIP_DISABLE_PIP_VERSION_CHECK=1
+OVA_UUM=0
+OSH=/home/yanggl/.oh-my-bash
+OMPCODE=1
+NO_COLOR=1
+MYSQL_PAGER=cat
+MOTD_SHOWN=pam
+MANPAGER=cat
+LSCOLORS=Gxfxcxdxdxegedabagacad
+LESSOPEN=| /usr/bin/lesspipe %s
+LESSCLOSE=/usr/bin/lesspipe %s %s
+LESS=FRX
+LC_HOME=/home/public/app/synopsys/lc/O-2018.06-SP1
+LC_CTYPE=en_US.UTF-8
+LC_ALL=C
+ICC_HOME=/home/public/app/synopsys/icc/O-2018.06-SP1
+ICC2_HOME=/home/public/app/synopsys/icc2/O-2018.06-SP1
+HOMEBREW_PAGER=cat
+HISTFILESIZE=2147450879
+GTK_MODULES=appmenu-gtk-module
+GPG_TTY=not a tty
+GLAB_PAGER=cat
+GIT_TERMINAL_PROMPT=0
+GIT_PAGER=cat
+GIT_EDITOR=true
+GH_PROMPT_DISABLED=1
+GH_PAGER=cat
+FM_HOME=/home/public/app/synopsys/fm/O-2018.06-SP1
+DVE_HOME=/home/public/app/synopsys/vcs-mx/O-2018.09-SP2
+DELTA_PAGER=cat
+DEBIAN_FRONTEND=noninteractive
+DC_HOME=/home/public/app/synopsys/syn/O-2018.06-SP1
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1006/bus
+CONDA_SHLVL=1
+CONDA_PYTHON_EXE=/home/yanggl/miniconda3/bin/python
+CONDA_PROMPT_MODIFIER=(base) 
+CONDA_PREFIX=/home/yanggl/miniconda3
+CONDA_EXE=/home/yanggl/miniconda3/bin/conda
+CONDA_DEFAULT_ENV=base
+COMPOSER_NO_INTERACTION=1
+CLOUDSDK_CORE_DISABLE_PROMPTS=1
+CLAUDE_CODE_NO_FLICKER=1
+CLAUDE_CODE_EFFORT_LEVEL=max
+CLAUDE_CODE_AUTO_COMPACT_WINDOW=500000
+CLAUDECODE=1
+CI=1
+CARGO_TERM_PROGRESS_WHEN=never
+BUN_INSTALL=/home/yanggl/.bun
+BAT_PAGER=cat
+AWS_PAGER=
+0
+10
+1780466902 /home/yanggl/code/xingyuan/tb/tb_mac_unit_ooo.sv
+1780468134 /home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv
+1780465856 /home/yanggl/code/xingyuan/rtl/mac_datapath.sv
+1780465791 /home/yanggl/code/xingyuan/rtl/skid_buffer.sv
+1780466078 /home/yanggl/code/xingyuan/tb/mac_tb_pkg.sv
+1780465768 /home/yanggl/code/xingyuan/rtl/mac_pkg.sv
+1780466787 /home/yanggl/code/xingyuan/sim/flist_ooo.f
+1550753332 /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/verdi.tab
+1550753332 /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab
+1551421246 /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/vcsdp_lite.tab
+5
+1551422344 /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvirsim.so
+1551421792 /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/liberrorinf.so
+1551421768 /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libsnpsmalloc.so
+1551421789 /home/public/app/synopsys/vcs-mx/O-2018.09-SP2/linux64/lib/libvfs.so
+1550752033 /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a
+1780468154 simv.daidir
+-1 partitionlib

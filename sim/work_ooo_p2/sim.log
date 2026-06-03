@@ -1,0 +1,23 @@
+Command: /home/yanggl/code/xingyuan/sim/work_ooo_p2/simv -l sim.log +fsdb=ooo_p2.fsdb
+Chronologic VCS simulator copyright 1991-2018
+Contains Synopsys proprietary information.
+Compiler version O-2018.09-SP2_Full64; Runtime version O-2018.09-SP2_Full64;  Jun  3 02:29 2026
+*Verdi* Loading libsscore_vcs201809.so
+FSDB Dumper for VCS, Release Verdi_O-2018.09-SP2, Linux x86_64/64bit, 02/21/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'ooo_p2.fsdb'
+*Verdi* : Begin traversing the scope (tb_mac_unit_ooo), layer (0).
+*Verdi* : End of traversing.
+[65000] scenario: ooo tight arrival (gmax=0)
+[1225000] scenario: ooo skewed arrival (gmax=8)
+[13295000] scenario: ooo saturate 16 in-flight + heavy backpressure
+[70875000] scenario: ooo reset interrupt + recovery
+==== OOO PIPE_STAGES=2 : gen=1510 recv=1496 checked=1496 ooo_returns=71 peak_inflight=16 errors=0 ====
+TEST PASSED
+$finish called from file "/home/yanggl/code/xingyuan/tb/tb_mac_unit_ooo.sv", line 202.
+$finish at simulation time             94535000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 94535000 ps
+CPU Time:      0.370 seconds;       Data structure size:   0.0Mb
+Wed Jun  3 02:29:15 2026

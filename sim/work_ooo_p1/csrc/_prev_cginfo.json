@@ -1,0 +1,412 @@
+{
+    "MlibObjs": {},
+    "cycles_program_begin": 388532413002923,
+    "incremental": "on",
+    "cpu_cycles_pass2_start": 388533696761102,
+    "perf": [
+        {
+            "stat": [
+                "main",
+                "entry",
+                0.026417016983032227,
+                0.032530999999999997,
+                0.032530999999999997,
+                225656,
+                225660,
+                0.0,
+                0.0,
+                1780466915.620656,
+                388532413769871
+            ],
+            "sub": [
+                {
+                    "stat": [
+                        "doParsingAndDesignResolution",
+                        "entry",
+                        0.16548490524291992,
+                        0.035207000000000002,
+                        0.043029999999999999,
+                        247124,
+                        247144,
+                        0.0,
+                        0.0,
+                        1780466915.7597239,
+                        388532753820145
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doParsingAndDesignResolution",
+                        "exit",
+                        0.18467593193054199,
+                        0.049281999999999999,
+                        0.045175,
+                        247516,
+                        248164,
+                        0.0,
+                        0.0,
+                        1780466915.7789149,
+                        388532800761336
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doPostDesignResolutionToVir2Vcs",
+                        "entry",
+                        0.18751311302185059,
+                        0.049281999999999999,
+                        0.046357000000000002,
+                        247516,
+                        248164,
+                        0.0,
+                        0.0,
+                        1780466915.7817521,
+                        388532807668058
+                    ],
+                    "sub": [
+                        {
+                            "stat": [
+                                "doUptoVir2VcsNoSepCleanup",
+                                "entry",
+                                0.21181988716125488,
+                                0.056978000000000001,
+                                0.052907999999999997,
+                                248036,
+                                252136,
+                                0.0,
+                                0.0,
+                                1780466915.8060589,
+                                388532867118459
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doUptoVir2VcsNoSepCleanup",
+                                "exit",
+                                0.42198896408081055,
+                                0.092728000000000005,
+                                0.076601000000000002,
+                                253820,
+                                253840,
+                                0.020615000000000001,
+                                0.024275000000000001,
+                                1780466916.016228,
+                                388533381081664
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doRadify_vir2vcsAll",
+                                "entry",
+                                0.42227697372436523,
+                                0.092784000000000005,
+                                0.076647999999999994,
+                                253820,
+                                253840,
+                                0.020615000000000001,
+                                0.024275000000000001,
+                                1780466916.016516,
+                                388533381695242
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doRadify_vir2vcsAll",
+                                "exit",
+                                0.4317629337310791,
+                                0.095879000000000006,
+                                0.079898999999999998,
+                                253820,
+                                253840,
+                                0.020615000000000001,
+                                0.024275000000000001,
+                                1780466916.0260019,
+                                388533404924770
+                            ],
+                            "sub": []
+                        }
+                    ]
+                },
+                {
+                    "stat": [
+                        "doPostDesignResolutionToVir2Vcs",
+                        "exit",
+                        0.43200898170471191,
+                        0.095918000000000003,
+                        0.079931000000000002,
+                        253820,
+                        253840,
+                        0.020615000000000001,
+                        0.024275000000000001,
+                        1780466916.026248,
+                        388533405484718
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doGAToPass2",
+                        "entry",
+                        0.4322350025177002,
+                        0.095948000000000006,
+                        0.079957,
+                        253820,
+                        253840,
+                        0.020615000000000001,
+                        0.024275000000000001,
+                        1780466916.026474,
+                        388533406030480
+                    ],
+                    "sub": [
+                        {
+                            "stat": [
+                                "DoPass2",
+                                "entry",
+                                0.55107998847961426,
+                                0.099858000000000002,
+                                0.079957,
+                                252396,
+                                253840,
+                                0.056862000000000003,
+                                0.036561000000000003,
+                                1780466916.145319,
+                                388533696742947
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "DoPass2",
+                                "exit",
+                                0.69071197509765625,
+                                0.17211199999999999,
+                                0.103967,
+                                254372,
+                                254400,
+                                0.056862000000000003,
+                                0.044637000000000003,
+                                1780466916.284951,
+                                388534038144028
+                            ],
+                            "sub": []
+                        }
+                    ]
+                },
+                {
+                    "stat": [
+                        "doGAToPass2",
+                        "exit",
+                        0.69915890693664551,
+                        0.17500399999999999,
+                        0.10581599999999999,
+                        254372,
+                        254400,
+                        0.056862000000000003,
+                        0.044637000000000003,
+                        1780466916.2933979,
+                        388534058799880
+                    ],
+                    "sub": []
+                }
+            ]
+        },
+        {
+            "stat": [
+                "main",
+                "exit",
+                0.70022702217102051,
+                0.17527599999999999,
+                0.10598100000000001,
+                254364,
+                254400,
+                0.056862000000000003,
+                0.044637000000000003,
+                1780466916.294466,
+                388534061390657
+            ],
+            "sub": []
+        }
+    ],
+    "CurCompileUdps": {},
+    "PEModules": [],
+    "PrevCompiledModules": {
+        "tb_mac_unit_ooo": {
+            "UsB9T_d": {
+                "checksum": 0,
+                "mod": "tb_mac_unit_ooo",
+                "bytes": 217872,
+                "archive": "archive.1/_1352229_archive_1.a",
+                "out": "UsB9T_d.o",
+                "mode": 4
+            }
+        },
+        "mac_pkg": {
+            "vZRFK_d": {
+                "checksum": 0,
+                "mod": "mac_pkg",
+                "bytes": 6576,
+                "archive": "archive.1/_prev_archive_1.a",
+                "out": "vZRFK_d.o",
+                "mode": 4
+            }
+        },
+        "...MASTER...": {
+            "amcQw_d": {
+                "checksum": 0,
+                "mod": "...MASTER...",
+                "bytes": 8280,
+                "out": "objs/amcQw_d.o",
+                "mode": 4
+            }
+        },
+        "mac_tb_pkg": {
+            "z13kn_d": {
+                "checksum": 0,
+                "mod": "mac_tb_pkg",
+                "bytes": 42138,
+                "archive": "archive.1/_prev_archive_1.a",
+                "out": "z13kn_d.o",
+                "mode": 4
+            }
+        },
+        "std": {
+            "reYIK_d": {
+                "checksum": 0,
+                "mod": "std",
+                "bytes": 43144,
+                "archive": "archive.1/_prev_archive_1.a",
+                "out": "reYIK_d.o",
+                "mode": 4
+            }
+        }
+    },
+    "NameTable": {
+        "std": [
+            "std",
+            "reYIK",
+            "module",
+            1
+        ],
+        "tb_mac_unit_ooo": [
+            "tb_mac_unit_ooo",
+            "UsB9T",
+            "module",
+            4
+        ],
+        "mac_pkg": [
+            "mac_pkg",
+            "vZRFK",
+            "module",
+            2
+        ],
+        "...MASTER...": [
+            "SIM",
+            "amcQw",
+            "module",
+            5
+        ],
+        "mac_tb_pkg": [
+            "mac_tb_pkg",
+            "z13kn",
+            "module",
+            3
+        ]
+    },
+    "Misc": {
+        "daidir": "/home/yanggl/code/xingyuan/sim/work_ooo_p1/simv.daidir",
+        "vcs_version": "O-2018.09-SP2_Full64",
+        "vcs_build_date": "Build Date = Feb 28 2019 22:34:30",
+        "csrc": "csrc",
+        "master_pid": 1352229,
+        "archive_dir": "archive.1",
+        "VCS_HOME": "/home/public/app/synopsys/vcs-mx/O-2018.09-SP2",
+        "hostname": "",
+        "daidir_abs": "/home/yanggl/code/xingyuan/sim/work_ooo_p1/simv.daidir",
+        "cwd": "/home/yanggl/code/xingyuan/sim/work_ooo_p1",
+        "csrc_abs": "/home/yanggl/code/xingyuan/sim/work_ooo_p1/csrc",
+        "default_output_dir": "csrc"
+    },
+    "CurCompileModules": [
+        "...MASTER...",
+        "std",
+        "mac_pkg",
+        "mac_tb_pkg",
+        "tb_mac_unit_ooo",
+        "tb_mac_unit_ooo"
+    ],
+    "stat": {
+        "cpu_cycles_cgstart": 388533696949923,
+        "ru_self_cgstart": {
+            "ru_utime_sec": 0.099959000000000006,
+            "ru_stime_sec": 0.079966999999999996,
+            "ru_maxrss_kb": 115680,
+            "ru_minflt": 10841,
+            "ru_majflt": 0,
+            "ru_nvcsw": 5665,
+            "ru_nivcsw": 0
+        },
+        "nQuads": 5022,
+        "peak_mem_kb": 254400,
+        "Frontend(%)": 67.540527503574694,
+        "ru_childs_cgstart": {
+            "ru_utime_sec": 0.056862000000000003,
+            "ru_stime_sec": 0.036561000000000003,
+            "ru_maxrss_kb": 27564,
+            "ru_minflt": 5335,
+            "ru_majflt": 0,
+            "ru_nvcsw": 9275,
+            "ru_nivcsw": 0
+        },
+        "nMops": 12444,
+        "totalObjSize": 355056,
+        "realTime": 0.70069694519042969,
+        "ru_self_end": {
+            "ru_utime_sec": 0.17532600000000001,
+            "ru_stime_sec": 0.10601099999999999,
+            "ru_maxrss_kb": 125768,
+            "ru_minflt": 14195,
+            "ru_majflt": 0,
+            "ru_nvcsw": 7442,
+            "ru_nivcsw": 0
+        },
+        "mop/quad": 2.4778972520908007,
+        "mopSpeed": 165112.05169371213,
+        "ru_childs_end": {
+            "ru_utime_sec": 0.056862000000000003,
+            "ru_stime_sec": 0.044637000000000003,
+            "ru_maxrss_kb": 27992,
+            "ru_minflt": 5551,
+            "ru_majflt": 0,
+            "ru_nvcsw": 10097,
+            "ru_nivcsw": 0
+        },
+        "cpu_cycles_end": 388534061568405,
+        "cpu_cycles_total": 1648565482,
+        "quadSpeed": 66633.93793039395,
+        "outputSizePerQuad": 70.700119474313027,
+        "CodeGen(%)": 32.459472496425306
+    },
+    "CompileStrategy": "fullobj",
+    "rlimit": {
+        "data": -1,
+        "stack": -1
+    },
+    "SIMBData": {
+        "archive": "archive.1/_1352229_archive_1.a",
+        "out": "amcQwB.o",
+        "bytes": 136584,
+        "text": 0
+    },
+    "CompileProcesses": [
+        "cgproc.1352229.json"
+    ],
+    "LVLData": [
+        "SIM"
+    ],
+    "CompileStatus": "Successful"
+}

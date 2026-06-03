@@ -1,0 +1,313 @@
+{
+    "Modules": {
+        "...MASTER...": {
+            "start_perf": [
+                0.67527294158935547,
+                0.104146,
+                0.091647999999999993,
+                251236,
+                252672,
+                1780466466.1468339,
+                387433299998906
+            ],
+            "child_modules": {
+                "mac_pkg": 1,
+                "mac_tb_pkg": 1,
+                "std": 1,
+                "tb_mac_unit": 1
+            },
+            "end_perf": [
+                0.68547916412353516,
+                0.10895100000000001,
+                0.092189999999999994,
+                252224,
+                252672,
+                387433325021418,
+                0,
+                0
+            ],
+            "nQuads": 0,
+            "nRouts": 5,
+            "nMops": 0
+        },
+        "std": {
+            "start_perf": [
+                0.68585801124572754,
+                0.109037,
+                0.092261999999999997,
+                252224,
+                252672,
+                1780466466.157419,
+                387433325889183
+            ],
+            "child_modules": {},
+            "Compiled": "Yes",
+            "svclass": [
+                "$vcs_nba_dyn_obj",
+                576,
+                35,
+                2,
+                2,
+                0,
+                "sigprop$$",
+                576,
+                35,
+                2,
+                2,
+                0,
+                "process",
+                2380,
+                200,
+                8,
+                8,
+                0,
+                "event",
+                597,
+                34,
+                2,
+                2,
+                0,
+                "mailbox",
+                1769,
+                140,
+                9,
+                9,
+                0,
+                "semaphore",
+                1119,
+                84,
+                5,
+                5,
+                0
+            ],
+            "Compiled Times": 1,
+            "end_perf": [
+                0.70661211013793945,
+                0.115796,
+                0.098641000000000006,
+                253212,
+                253216,
+                387433376651248,
+                8589934594,
+                0
+            ],
+            "nQuads": 218,
+            "nRouts": 33,
+            "nMops": 528
+        },
+        "mac_pkg": {
+            "start_perf": [
+                0.70690703392028809,
+                0.115856,
+                0.098692000000000002,
+                253212,
+                253216,
+                1780466466.178468,
+                387433377335190
+            ],
+            "child_modules": {},
+            "Compiled": "Yes",
+            "Compiled Times": 1,
+            "end_perf": [
+                0.71247601509094238,
+                0.116951,
+                0.100244,
+                253212,
+                253236,
+                387433390981347,
+                12884901889,
+                0
+            ],
+            "nQuads": 0,
+            "nRouts": 5,
+            "nMops": 0
+        },
+        "mac_tb_pkg": {
+            "start_perf": [
+                0.71275806427001953,
+                0.117005,
+                0.10029,
+                253212,
+                253236,
+                1780466466.184319,
+                387433391645395
+            ],
+            "child_modules": {},
+            "Compiled": "Yes",
+            "svclass": [
+                "mac_txn",
+                1506,
+                90,
+                5,
+                4,
+                17179869197,
+                "mac_scoreboard_io",
+                4359,
+                524,
+                6,
+                6,
+                17179869222,
+                "mac_scoreboard_ooo",
+                2539,
+                156,
+                7,
+                7,
+                17179869256
+            ],
+            "Compiled Times": 1,
+            "end_perf": [
+                0.72960114479064941,
+                0.127746,
+                0.102196,
+                253212,
+                253236,
+                387433432870050,
+                17179869185,
+                0
+            ],
+            "nQuads": 236,
+            "nRouts": 25,
+            "nMops": 906
+        },
+        "tb_mac_unit": {
+            "start_perf": [
+                0.72988200187683105,
+                0.12779299999999999,
+                0.10223400000000001,
+                253212,
+                253236,
+                1780466466.201443,
+                387433433444085
+            ],
+            "child_modules": {},
+            "Compiled": "Yes",
+            "svclass": [
+                "_vcs_struct_Blasted_item_t",
+                0,
+                0,
+                0,
+                0,
+                0,
+                "_vcs_struct_item_t",
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "Compiled Times": 1,
+            "end_perf": [
+                0.80090904235839844,
+                0.19276699999999999,
+                0.104765,
+                253212,
+                253236,
+                387433607131592,
+                34359738369,
+                0
+            ],
+            "nQuads": 4047,
+            "nRouts": 452,
+            "nMops": 9451
+        }
+    },
+    "CompUnits": {
+        "z13kn_d": {
+            "archive": "archive.0/_1344869_archive_1.a",
+            "mod": "mac_tb_pkg",
+            "text": 9715,
+            "out": "z13kn_d.o",
+            "cls": 8404,
+            "bytes": 41148,
+            "mode": 4,
+            "checksum": 0
+        },
+        "vZRFK_d": {
+            "archive": "archive.0/_1344869_archive_1.a",
+            "mod": "mac_pkg",
+            "text": 228,
+            "out": "vZRFK_d.o",
+            "bytes": 6584,
+            "mode": 4,
+            "checksum": 0
+        },
+        "reYIK_d": {
+            "archive": "archive.0/_1344869_archive_1.a",
+            "mod": "std",
+            "text": 7337,
+            "out": "reYIK_d.o",
+            "cls": 7017,
+            "bytes": 43152,
+            "mode": 4,
+            "checksum": 0
+        },
+        "amcQw_d": {
+            "mod": "...MASTER...",
+            "text": 498,
+            "out": "objs/amcQw_d.o",
+            "bytes": 8288,
+            "mode": 4,
+            "checksum": 0
+        },
+        "cDqjj_d": {
+            "archive": "archive.0/_1344869_archive_1.a",
+            "mod": "tb_mac_unit",
+            "text": 83169,
+            "out": "cDqjj_d.o",
+            "bytes": 205228,
+            "mode": 4,
+            "checksum": 0
+        }
+    },
+    "reusePaths": {},
+    "ObjArchives": [
+        {
+            "objects": [
+                [
+                    "reYIK_d.o",
+                    43152
+                ],
+                [
+                    "vZRFK_d.o",
+                    6584
+                ],
+                [
+                    "z13kn_d.o",
+                    41148
+                ],
+                [
+                    "cDqjj_d.o",
+                    205228
+                ],
+                [
+                    "amcQwB.o",
+                    137324
+                ]
+            ],
+            "archive": "archive.0/_1344869_archive_1.a",
+            "size": 433436
+        }
+    ],
+    "stat": {
+        "ru_childs_end": {
+            "ru_maxrss_kb": 27668,
+            "ru_stime_sec": 0.112553,
+            "ru_utime_sec": 0.016497999999999999,
+            "ru_minflt": 5539,
+            "ru_majflt": 0,
+            "ru_nvcsw": 10039,
+            "ru_nivcsw": 4
+        },
+        "ru_self_end": {
+            "ru_maxrss_kb": 125224,
+            "ru_stime_sec": 0.110336,
+            "ru_utime_sec": 0.19520999999999999,
+            "ru_minflt": 14731,
+            "ru_majflt": 0,
+            "ru_nvcsw": 7757,
+            "ru_nivcsw": 2
+        },
+        "cpu_cycles_end": 387433644212514,
+        "peak_mem_kb": 253236
+    }
+}

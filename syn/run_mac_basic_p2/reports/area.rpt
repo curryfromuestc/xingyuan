@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : mac_basic_p2
+Version: O-2018.06-SP1
+Date   : Wed Jun  3 02:14:39 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    lsi_10k (File: /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db)
+
+Number of ports:                           51
+Number of nets:                           545
+Number of cells:                          457
+Number of combinational cells:            386
+Number of sequential cells:                71
+Number of macros/black boxes:               0
+Number of buf/inv:                         20
+Number of references:                      31
+
+Combinational area:               1131.000000
+Buf/Inv area:                       27.000000
+Noncombinational area:             647.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  1778.000000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+mac_basic_p2                      1778.0000    100.0  1131.0000   647.0000  0.0000  mac_basic_p2
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 1131.0000   647.0000  0.0000
+
+1

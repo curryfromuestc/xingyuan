@@ -1,0 +1,294 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+set search_path [concat $search_path {/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn} ]
+. /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn /home/public/app/synopsys/syn/O-2018.06-SP1/minpower/syn /home/public/app/synopsys/syn/O-2018.06-SP1/dw/syn_ver /home/public/app/synopsys/syn/O-2018.06-SP1/dw/sim_ver /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn
+set target_library lsi_10k.db
+lsi_10k.db
+set link_library "* lsi_10k.db dw_foundation.sldb"
+* lsi_10k.db dw_foundation.sldb
+analyze -format sverilog [list {/home/yanggl/code/xingyuan/rtl/mac_pkg.sv} {/home/yanggl/code/xingyuan/rtl/skid_buffer.sv} {/home/yanggl/code/xingyuan/rtl/mac_datapath.sv} {/home/yanggl/code/xingyuan/rtl/mac_unit.sv} {/home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv} {/home/yanggl/code/xingyuan/rtl/mac_syn_wrappers.sv}]
+Running PRESTO HDLC
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_pkg.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/skid_buffer.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_datapath.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_unit.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_unit_ooo.sv
+Compiling source file /home/yanggl/code/xingyuan/rtl/mac_syn_wrappers.sv
+Presto compilation completed successfully.
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db'
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/dw_foundation.sldb'
+1
+elaborate mac_basic_p2
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/gtech.db'
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/standard.sldb'
+  Loading link library 'lsi_10k'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully.
+Elaborated 1 design.
+Current design is now 'mac_basic_p2'.
+Information: Building the design 'mac_unit' instantiated from design 'mac_basic_p2' with
+	the parameters "PIPE_STAGES=2". (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'skid_buffer' instantiated from design 'mac_unit_PIPE_STAGES2' with
+	the parameters "W=32'h00000008". (HDL-193)
+
+Inferred memory devices in process
+	in routine skid_buffer_00000008 line 35 in file
+		'/home/yanggl/code/xingyuan/rtl/skid_buffer.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      full_reg       | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'mac_datapath' instantiated from design 'mac_unit_PIPE_STAGES2' with
+	the parameters "PIPE_STAGES=32'h00000002". (HDL-193)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_datapath.sv:56: signed to unsigned conversion occurs. (VER-318)
+Warning:  /home/yanggl/code/xingyuan/rtl/mac_datapath.sv:63: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine mac_datapath_00000002 line 53 in file
+		'/home/yanggl/code/xingyuan/rtl/mac_datapath.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       idr_reg       | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       vld_reg       | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine mac_datapath_00000002 line 78 in file
+		'/home/yanggl/code/xingyuan/rtl/mac_datapath.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|   g_p2.r_out_reg    | Flip-flop |  17   |  Y  | N  | N  | N  | N  | N  | N  |
+|    g_p2.r_p_reg     | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|    g_p2.r_c_reg     | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+1
+current_design mac_basic_p2
+Current design is 'mac_basic_p2'.
+{mac_basic_p2}
+link
+
+  Linking design 'mac_basic_p2'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (4 designs)               /home/yanggl/code/xingyuan/syn/run_mac_basic_p2/mac_basic_p2.db, etc
+  lsi_10k (library)           /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db
+  dw_foundation.sldb (library) /home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/dw_foundation.sldb
+
+1
+create_clock -period 5.0 [get_ports clk]
+1
+if {[catch {compile_ultra}]} { compile }
+Information: Performing power optimization. (PWR-850)
+Analyzing: "/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db"
+Library analysis succeeded.
+Warning: The cache_read directory ~ is not readable.  (SYNOPT-10)
+Warning: The cache_write directory ~ is not writable. So no cache elements can be written.   (SYNOPT-11)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        | O-2018.06-DWBB_201806.1 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 6 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+Information: Uniquified 3 instances of design 'skid_buffer_00000008'. (OPT-1056)
+  Simplifying Design 'mac_basic_p2'
+
+Loaded alib file './alib-52/lsi_10k.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/sb_a before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/u_dp before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/sb_c before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u/sb_b before Pass 1 (OPT-776)
+Information: Ungrouping 5 of 6 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'mac_basic_p2'
+ Implement Synthetic for 'mac_basic_p2'.
+Information: Added key list 'DesignWare' to design 'mac_basic_p2'. (DDB-72)
+Memory usage for J1 task 148 Mbytes -- main task 148 Mbytes.
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Warning: Target library(s) are not characterized for internal power.  Compile with power constraints is NOT recommended. (PWR-13)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+  Mapping 'mac_basic_p2_DW_mult_tc_2'
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:02    1951.0      9.87     239.5       0.0                              0.0000
+    0:00:02    1956.0      9.86     240.0       0.0                              0.0000
+    0:00:02    1956.0      9.86     240.0       0.0                              0.0000
+    0:00:02    1954.0      9.50     280.3       0.0                              0.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:03    1928.0      9.47     283.8       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1867.0      9.47     318.5       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:03    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:04    1871.0      9.34     318.2       0.0                              0.0000
+    0:00:04    1867.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1867.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1867.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1867.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1867.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:04    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:05    1866.0      9.27     313.2       0.0                              0.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:05    1866.0      9.27     313.2       0.0                              0.0000
+    0:00:05    1833.0      9.27     276.6       0.0                              0.0000
+    0:00:05    1828.0      9.27     275.9       0.0                              0.0000
+    0:00:05    1828.0      9.27     275.9       0.0                              0.0000
+    0:00:05    1824.0      9.27     307.1       0.0                              0.0000
+    0:00:05    1815.0      9.27     302.9       0.0                              0.0000
+    0:00:05    1817.0      9.27     302.9       0.0                              0.0000
+    0:00:05    1822.0      9.27     302.6       0.0                              0.0000
+    0:00:05    1822.0      9.27     302.6       0.0                              0.0000
+    0:00:05    1778.0      9.27     279.1       0.0                              0.0000
+Loading db file '/home/public/app/synopsys/syn/O-2018.06-SP1/libraries/syn/lsi_10k.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+change_names -rules verilog -hierarchy
+1
+write -format verilog -hierarchy -output {/home/yanggl/code/xingyuan/syn/run_mac_basic_p2/outputs/mac_basic_p2.v}
+Writing verilog file '/home/yanggl/code/xingyuan/syn/run_mac_basic_p2/outputs/mac_basic_p2.v'.
+1
+report_area -hierarchy > {/home/yanggl/code/xingyuan/syn/run_mac_basic_p2/reports/area.rpt}
+report_timing > {/home/yanggl/code/xingyuan/syn/run_mac_basic_p2/reports/timing.rpt}
+report_qor > {/home/yanggl/code/xingyuan/syn/run_mac_basic_p2/reports/qor.rpt}
+exit
+
+Memory usage for main task 148 Mbytes.
+Memory usage for this session 148 Mbytes.
+CPU usage for this session 62 seconds ( 0.02 hours ).
+
+Thank you...

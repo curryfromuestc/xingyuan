@@ -1,0 +1,22 @@
+
+Warning-[LINX_KRNL] Unsupported Linux kernel
+  Linux kernel '5.15.0-179-generic' is not supported.
+  Supported versions are 2.4* or 2.6*.
+
+Command: vcs -full64 -sverilog -debug_access+all -P /home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab \
+/home/public/app/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a -f \
+/home/yanggl/code/xingyuan/sim/flist_basic.f -top tb_mac_unit -o simv -l compile.log \
+-timescale=1ns/1ps
+                         Chronologic VCS (TM)
+       Version O-2018.09-SP2_Full64 -- Wed Jun  3 02:46:34 2026
+               Copyright (c) 1991-2018 by Synopsys Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+The design hasn't changed and need not be recompiled. 
+If you really want to, delete file /home/yanggl/code/xingyuan/sim/work_basic_p1/simv.daidir/.vcs.timestamp and
+run VCS again.
+
